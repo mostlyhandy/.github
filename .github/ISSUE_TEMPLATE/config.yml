@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Suggest a feature
+    url: https://github.com/orgs/mostlyhandy/discussions/categories/ideas
+    about: Include the app name and the problem you want to solve.
+  - name: Ask a question
+    url: https://github.com/orgs/mostlyhandy/discussions/categories/q-a
+    about: Get help using a Mostly Handy app.
+  - name: Report a security problem privately
+    url: https://github.com/mostlyhandy/.github/blob/main/SECURITY.md
+    about: Keep vulnerabilities and sensitive details out of public issues.

@@ -1,0 +1,47 @@
+name: Bug report
+description: Report a crash, regression, accessibility problem or reproducible slowdown.
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search existing issues first. Report one problem at a time using made-up data.
+        This report is public. Leave out real trip exports, private documents and credentials.
+        [Report a security problem privately](https://github.com/mostlyhandy/.github/blob/main/SECURITY.md).
+  - type: input
+    id: environment
+    attributes:
+      label: Where did this happen?
+      description: Include the app version or test date, operating system, browser and device as applicable.
+      placeholder: Pack Mate web preview, iPhone, Safari, Home Screen app, offline
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I reproduce it?
+      description: Start from opening the app. Mention if the problem happens only sometimes.
+      placeholder: |
+        1. Create a sample trip.
+        2. Check an item.
+        3. Close the app and reopen it offline.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact error if you can share it safely.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Anything else that might help?
+      description: A redacted screenshot, workaround or last working version is helpful.
