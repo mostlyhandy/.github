@@ -10,4 +10,4 @@ Build a list around your plans, the weather and the gear you’re bringing. Chec
 
 Open the app once while connected and keep packing offline. Trips stay on the device you use. You can export a copy to take to another device.
 
-[Get started](https://github.com/mostlyhandy/pack-mate#readme) · [Report a problem](https://github.com/mostlyhandy/pack-mate/issues)
+**[Open Pack Mate](https://pack-mate.mostlyhandy.workers.dev/)** · [Source and setup](https://github.com/mostlyhandy/pack-mate#readme) · [Report a problem](https://github.com/mostlyhandy/pack-mate/issues)
